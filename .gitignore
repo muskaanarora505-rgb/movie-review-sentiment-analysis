@@ -1,0 +1,6 @@
+# large data: download the Kaggle "IMDB Dataset of 50K Movie Reviews" into data/
+data/*.csv
+data/*.db
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
