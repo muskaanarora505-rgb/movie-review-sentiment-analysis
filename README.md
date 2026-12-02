@@ -5,6 +5,8 @@ each prediction, and analyse audience sentiment with SQL and Tableau.
 
 **Stack:** Python, Pandas, NLTK, Scikit-learn, SQL (SQLite), Tableau, Streamlit
 
+**Live demo:** https://muskaan-movie-sentiment.streamlit.app/
+
 ## Key results
 
 | | |
